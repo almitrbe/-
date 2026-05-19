@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:fillViewport="true">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:background="#1E1E1E"
+         android:padding="20dp"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="16dp"
+             android:textSize="20sp"
+             android:textColor="#FFFFFF"
+             android:text="خصائص الويدجت"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#AAAAAA"
+             android:text="النوع:" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:layout_marginBottom="12dp"
+             android:textSize="16sp"
+             android:textColor="#FFFFFF"
+             android:id="@+id/widget_type_label"
+             android:text="TEXT" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#AAAAAA"
+             android:layout_marginTop="8dp"
+             android:text="المحتوى النصي" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:background="#2A2A2A"
+             android:gravity="top|start"
+             android:hint="أدخل النص..."
+             android:padding="12dp"
+             android:textColorHint="#666666"
+             android:textColor="#FFFFFF"
+             android:minLines="2"
+             android:inputType="textMultiLine"
+             android:id="@+id/edit_content" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#AAAAAA"
+             android:layout_marginTop="16dp"
+             android:text="حجم الخط (sp)" />
+
+        <SeekBar
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:max="40"
+             android:progress="18"
+             android:id="@+id/seek_text_size" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="8dp"
+             android:textColor="#FFFFFF"
+             android:id="@+id/text_size_value"
+             android:text="18" />
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:layout_marginTop="8dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="14sp"
+                 android:textColor="#AAAAAA"
+                 android:layout_weight="1"
+                 android:text="لون النص" />
+
+            <View
+                 android:layout_height="36dp"
+                 android:layout_width="36dp"
+                 android:layout_marginEnd="8dp"
+                 android:background="#FFFFFF"
+                 android:id="@+id/color_preview_text" />
+
+            <Button
+                 android:layout_height="36dp"
+                 android:layout_width="wrap_content"
+                 android:textSize="12sp"
+                 android:backgroundTint="#FF6200"
+                 android:id="@+id/btn_pick_text_color"
+                 android:text="اختيار" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:layout_marginTop="12dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="14sp"
+                 android:textColor="#AAAAAA"
+                 android:layout_weight="1"
+                 android:text="لون الخلفية" />
+
+            <View
+                 android:layout_height="36dp"
+                 android:layout_width="36dp"
+                 android:layout_marginEnd="8dp"
+                 android:background="#000000"
+                 android:id="@+id/color_preview_bg" />
+
+            <Button
+                 android:layout_height="36dp"
+                 android:layout_width="wrap_content"
+                 android:textSize="12sp"
+                 android:backgroundTint="#FF6200"
+                 android:id="@+id/btn_pick_bg_color"
+                 android:text="اختيار" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#AAAAAA"
+             android:layout_marginTop="16dp"
+             android:text="شفافية الخلفية (0-255)" />
+
+        <SeekBar
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:max="255"
+             android:progress="128"
+             android:id="@+id/seek_bg_alpha" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="8dp"
+             android:textColor="#FFFFFF"
+             android:id="@+id/bg_alpha_value"
+             android:text="128" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#AAAAAA"
+             android:layout_marginTop="8dp"
+             android:text="نوع الخط" />
+
+        <Spinner
+             android:layout_height="48dp"
+             android:layout_width="match_parent"
+             android:background="#2A2A2A"
+             android:popupBackground="#2A2A2A"
+             android:dropDownVerticalOffset="40dp"
+             android:id="@+id/spinner_font">
+
+        </Spinner>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:orientation="vertical"
+             android:id="@+id/section_extra">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="#AAAAAA"
+                 android:layout_marginTop="16dp"
+                 android:text="إعدادات إضافية" />
+
+            <EditText
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:background="#2A2A2A"
+                 android:hint="بيانات إضافية (JSON)"
+                 android:padding="12dp"
+                 android:textColorHint="#666666"
+                 android:textColor="#FFFFFF"
+                 android:inputType="text"
+                 android:id="@+id/edit_extra_data" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="end"
+             android:orientation="horizontal"
+             android:layout_marginTop="24dp">
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:backgroundTint="#555555"
+                 android:textColor="#FFFFFF"
+                 android:id="@+id/btn_cancel"
+                 android:text="إلغاء" />
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:backgroundTint="#03DAC5"
+                 android:textColor="#FFFFFF"
+                 android:layout_marginStart="12dp"
+                 android:id="@+id/btn_save"
+                 android:text="حفظ" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

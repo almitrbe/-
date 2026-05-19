@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    tools:context=".SettingsDashboardActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1E1E1E"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:titleTextColor="@android:color/white" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="التحكم العام والمسارات"
+                android:textColor="#FF7A1A"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <Button
+                        android:id="@+id/btn_route_manager"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginBottom="10dp"
+                        android:backgroundTint="#03DAC5"
+                        android:text="مدير المسارات"
+                        android:textAllCaps="false" />
+
+                    <Button
+                        android:id="@+id/btn_import_gpx"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginBottom="10dp"
+                        android:backgroundTint="#3949AB"
+                        android:text="استيراد ملف GPX"
+                        android:textAllCaps="false" />
+
+                    <Button
+                        android:id="@+id/btn_clear_active_route"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginBottom="12dp"
+                        android:backgroundTint="#B00020"
+                        android:text="مسح المسار النشط"
+                        android:textAllCaps="false" />
+
+                    <TextView
+                        android:id="@+id/text_route_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp"
+                        android:background="#2A2A2A"
+                        android:padding="12dp"
+                        android:text="لا يوجد مسار نشط حالياً"
+                        android:textColor="#D0D0D0"
+                        android:textSize="13sp" />
+
+                    <CheckBox
+                        android:id="@+id/checkbox_shutter_sound"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="صوت التقاط الصورة"
+                        android:textColor="@android:color/white" />
+
+                    <CheckBox
+                        android:id="@+id/checkbox_vibration_capture"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="اهتزاز عند التصوير"
+                        android:textColor="@android:color/white" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="واجهة التصوير الاحترافية"
+                android:textColor="#FF7A1A"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:text="جودة الصورة المحفوظة"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_image_quality"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginBottom="14dp"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:backgroundTint="#AAAAAA" />
+
+                    <CheckBox
+                        android:id="@+id/checkbox_show_grid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="إظهار شبكة التصوير فوق المعاينة فقط"
+                        android:textColor="@android:color/white" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:text="نوع الشبكة"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_grid_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:backgroundTint="#AAAAAA" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="إعدادات الختم النصي"
+                android:textColor="#FF7A1A"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <EditText
+                        android:id="@+id/edit_text_content_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:background="#2C2C2C"
+                        android:gravity="top|start"
+                        android:hint="اكتب النص الذي تريد دمجه فوق الصورة"
+                        android:minLines="3"
+                        android:padding="12dp"
+                        android:textColor="@android:color/white"
+                        android:textColorHint="#666666" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:orientation="horizontal">
+
+                        <CheckBox
+                            android:id="@+id/checkbox_show_date"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="إظهار التاريخ"
+                            android:textColor="@android:color/white" />
+
+                        <CheckBox
+                            android:id="@+id/checkbox_show_time"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="إظهار الوقت"
+                            android:textColor="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <CheckBox
+                        android:id="@+id/checkbox_show_seconds"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:text="إظهار الثواني"
+                        android:textColor="@android:color/white" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="تنسيق التاريخ"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_date_format"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:backgroundTint="#AAAAAA" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="تنسيق الوقت"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_time_format"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:backgroundTint="#AAAAAA" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="حجم النص"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <SeekBar
+                        android:id="@+id/seekbar_text_size_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:max="40" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="نمط الخط"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_font_style_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:backgroundTint="#AAAAAA" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btn_text_color_dashboard"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:backgroundTint="#6200EE"
+                            android:text="لون النص" />
+
+                        <Space
+                            android:layout_width="8dp"
+                            android:layout_height="1dp" />
+
+                        <Button
+                            android:id="@+id/btn_bg_color_dashboard"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:backgroundTint="#03DAC5"
+                            android:text="لون الخلفية" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="شفافية الخلفية"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <SeekBar
+                        android:id="@+id/seekbar_background_alpha_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="شفافية الختم بالكامل"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <SeekBar
+                        android:id="@+id/seekbar_opacity_dashboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+
+                    <!-- ── نمط النص ──────────────────────── -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:text="نمط النص"
+                        android:textColor="#FF7A1A"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:orientation="horizontal">
+
+                        <CheckBox
+                            android:id="@+id/checkbox_text_bold"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="سميك"
+                            android:textColor="@android:color/white" />
+
+                        <CheckBox
+                            android:id="@+id/checkbox_text_italic"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="مائل"
+                            android:textColor="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <CheckBox
+                        android:id="@+id/checkbox_shadow_enabled"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:text="ظل النص (Shadow)"
+                        android:textColor="@android:color/white" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="حجم الظل"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <SeekBar
+                        android:id="@+id/seekbar_shadow_radius"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:max="20" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp"
+                android:text="إعدادات المحطات Sta"
+                android:textColor="#FF7A1A"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="#1E1E1E"
+                app:cardCornerRadius="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <CheckBox
+                        android:id="@+id/checkbox_enable_stationing"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:text="تفعيل حساب المحطات تلقائياً"
+                        android:textColor="@android:color/white" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="6dp"
+                        android:text="المسافة بين المحطات بالمتر"
+                        android:textColor="#BBBBBB"
+                        android:textSize="12sp" />
+
+                    <EditText
+                        android:id="@+id/edit_segment_interval"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#2C2C2C"
+                        android:hint="مثال: 20"
+                        android:inputType="numberDecimal"
+                        android:padding="12dp"
+                        android:textColor="@android:color/white"
+                        android:textColorHint="#777777" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

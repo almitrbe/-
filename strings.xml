@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CameraEx Professional</string>
+    <string name="simple_settings">إعدادات بسيطة</string>
+    <string name="overlay_text_editor_title">محرر نصوص الكاميرا</string>
+    <string name="opacity_label">شفافية الويدجت</string>
+    <string name="station_label">المحطة الكيلومترية</string>
+    <string name="route_segmentation_label">تقسيم المسار (20م)</string>
+
+    <string name="settings_button_description">زر الإعدادات</string>
+    <string name="flash_button_description">زر الفلاش</string>
+    <string name="switch_camera_button_description">زر تبديل الكاميرا</string>
+    <string name="gallery_button_description">آخر صورة - المعرض</string>
+    <string name="shutter_button_description">زر التصوير</string>
+    <string name="grid_button_description">زر الشبكة</string>
+
+    <string name="general_settings_title">الإعدادات العامة</string>
+    <string name="manage_widgets_button">إدارة الويدجتات</string>
+    <string name="route_manager_button">إدارة المسارات</string>
+    <string name="import_gpx_button">استيراد ملف GPX من الجوال</string>
+    <string name="clear_active_route_button">مسح المسار النشط</string>
+    <string name="overlay_text_settings_title">إعدادات النص المتراكب</string>
+    <string name="text_content_label">محتوى النص الثابت</string>
+    <string name="enter_text_hint">اكتب النص الذي تريد ظهوره فوق شاشة الكاميرا والصورة</string>
+    <string name="show_date_time_label">إظهار التاريخ والوقت</string>
+    <string name="text_size_label">حجم النص</string>
+    <string name="font_style_label">نمط الخط</string>
+    <string name="text_color_button">لون النص</string>
+    <string name="background_color_button">لون الخلفية</string>
+    <string name="background_alpha_label">شفافية الخلفية</string>
+    <string name="widget_opacity_label">شفافية الويدجت بالكامل</string>
+    <string name="map_settings_title">إعدادات الخريطة</string>
+    <string name="map_size_label">حجم الخريطة المصغرة</string>
+    <string name="map_opacity_label">شفافية الخريطة</string>
+    <string name="stationing_settings_title">إعدادات المحطات</string>
+    <string name="enable_stationing_label">تفعيل قراءة المحطة وأقرب نقطة من GPX</string>
+    <string name="segment_interval_label">فاصل التقسيم (بالمتر)</string>
+    <string name="segment_interval_hint">مثال: 20</string>
+    <string name="shutter_sound_label">تفعيل صوت الالتقاط</string>
+    <string name="capture_vibration_label">تفعيل اهتزاز الالتقاط</string>
+    <string name="no_active_route">لا يوجد ملف GPX نشط حالياً.</string>
+    <string name="active_route_status">المسار النشط: %1$s&#10;عدد النقاط: %2$d&#10;فاصل التقسيم الافتراضي: %3$s م</string>
+
+    <!-- Focus system strings -->
+    <string name="focus_mode_auto">AF</string>
+    <string name="focus_mode_manual">MF</string>
+    <string name="focus_lock">AFL</string>
+    <string name="focus_lock_active">AFL ●</string>
+    <string name="focus_slider_near">قريب</string>
+    <string name="focus_slider_far">∞</string>
+    <string name="focus_locked_toast">تم قفل التركيز</string>
+    <string name="focus_unlocked_toast">تم فتح قفل التركيز</string>
+
+    <!-- Mode strip strings -->
+    <string name="mode_photo">صورة</string>
+    <string name="mode_video">فيديو</string>
+    <string name="mode_pro">برو</string>
+
+    <!-- Layer system strings -->
+    <string name="layer_locked">طبقة مقفولة</string>
+    <string name="layer_unlocked">طبقة مفتوحة</string>
+    <string name="layer_hidden">طبقة مخفية</string>
+    <string name="layer_visible">طبقة مرئية</string>
+    <string name="bring_to_front">إلى الأمام</string>
+    <string name="send_to_back">إلى الخلف</string>
+
+    <!-- Snap system strings -->
+    <string name="snap_enabled">نظام المحاذاة مفعّل</string>
+    <string name="snap_center">محاذاة للوسط</string>
+    <string name="snap_edge">محاذاة للحافة</string>
+
+    <!-- Control descriptions -->
+    <string name="ultra_wide_btn_description">العدسة الواسعة</string>
+    <string name="timer_btn_description">مؤقت التصوير</string>
+    <string name="zoom_label">التكبير</string>
+    <string name="capture_success">تم حفظ الصورة مع التراكبات بنجاح</string>
+    <string name="capture_failed">فشل التصوير</string>
+    <string name="no_gallery">تعذر فتح المعرض</string>
+
+    <!-- قائمة خيارات جودة الصورة -->
+    <string-array name="image_quality_options">
+        <item>الأصلية (بدون تغيير)</item>
+        <item>4K (3840 بكسل)</item>
+        <item>1080p (1920 بكسل)</item>
+        <item>720p (1280 بكسل)</item>
+    </string-array>
+</resources>

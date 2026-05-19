@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_white</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSurface">@color/settings_bg</item>
+        <item name="colorOnSurface">@color/settings_text_primary</item>
+        <item name="android:windowBackground">@color/camera_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="o_mr1">shortEdges</item>
+    </style>
+
+    <style name="AppTheme" parent="Base.AppTheme" />
+
+    <!-- Settings Activity Theme -->
+    <style name="SettingsTheme" parent="Base.AppTheme">
+        <item name="android:windowBackground">@color/settings_bg</item>
+    </style>
+
+    <!-- Fullscreen Camera Theme -->
+    <style name="CameraTheme" parent="Base.AppTheme">
+        <item name="android:windowBackground">@color/camera_background</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

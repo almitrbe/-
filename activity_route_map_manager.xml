@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="#FFFFFF"
+     android:orientation="vertical">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:background="#2196F3"
+         android:elevation="4dp"
+         android:padding="12dp"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="12dp"
+             android:textSize="20sp"
+             android:textColor="#FFFFFF"
+             android:text="مدير المسار والخريطة"
+             android:textStyle="bold" />
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center"
+             android:orientation="horizontal">
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:layout_weight="1"
+                 android:id="@+id/btnSetStart"
+                 android:text="نقطة البداية (A)" />
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:layout_weight="1"
+                 android:id="@+id/btnSetEnd"
+                 android:text="نقطة النهاية (B)" />
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:backgroundTint="#4CAF50"
+                 android:layout_weight="1"
+                 android:id="@+id/btnCalculate"
+                 android:text="حساب المسار" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#FFFFFF"
+             android:layout_marginTop="8dp"
+             android:text="نوع المسار:" />
+
+        <RadioGroup
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="horizontal"
+             android:id="@+id/rgRouteType">
+
+            <RadioButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textColor="#FFFFFF"
+                 android:checked="true"
+                 android:layout_weight="1"
+                 android:id="@+id/rbPaved"
+                 android:text="طريق معبد" />
+
+            <RadioButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textColor="#FFFFFF"
+                 android:layout_weight="1"
+                 android:id="@+id/rbStraight"
+                 android:text="خط مستقيم" />
+
+        </RadioGroup>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:layout_marginTop="8dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="#FFFFFF"
+                 android:text="فاصل التقسيم (متر):" />
+
+            <EditText
+                 android:layout_height="wrap_content"
+                 android:layout_width="80dp"
+                 android:background="#FFFFFF"
+                 android:padding="8dp"
+                 android:textSize="14sp"
+                 android:layout_marginStart="8dp"
+                 android:inputType="number"
+                 android:id="@+id/etInterval"
+                 android:text="20" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="#FFFFFF"
+             android:layout_marginTop="8dp"
+             android:text="نوع الخريطة:" />
+
+        <RadioGroup
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="horizontal"
+             android:id="@+id/rgMapType">
+
+            <RadioButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="12sp"
+                 android:textColor="#FFFFFF"
+                 android:checked="true"
+                 android:layout_weight="1"
+                 android:id="@+id/rbStreets"
+                 android:text="شوارع" />
+
+            <RadioButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="12sp"
+                 android:textColor="#FFFFFF"
+                 android:layout_weight="1"
+                 android:id="@+id/rbSatellite"
+                 android:text="قمر صناعي" />
+
+            <RadioButton
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="12sp"
+                 android:textColor="#FFFFFF"
+                 android:layout_weight="1"
+                 android:id="@+id/rbTerrain"
+                 android:text="تضاريس" />
+
+        </RadioGroup>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="horizontal"
+             android:layout_marginTop="8dp">
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:backgroundTint="#FF9800"
+                 android:layout_weight="1"
+                 android:id="@+id/btnSave"
+                 android:text="💾 حفظ" />
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:backgroundTint="#9C27B0"
+                 android:layout_weight="1"
+                 android:id="@+id/btnLoad"
+                 android:text="💾📂 تحميل" />
+
+            <Button
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_margin="4dp"
+                 android:textSize="12sp"
+                 android:backgroundTint="#F44336"
+                 android:layout_weight="1"
+                 android:id="@+id/btnClear"
+                 android:text="💾📂🗑️ مسح" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <org.osmdroid.views.MapView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:layout_weight="1"
+         android:id="@+id/mapView" />
+
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="route_type_options">
+        <item>طريق معبد (Paved Road)</item>
+        <item>خط مستقيم (Straight Line)</item>
+    </string-array>
+
+    <string-array name="font_styles">
+        <item>عادي (Normal)</item>
+        <item>عريض (Bold)</item>
+        <item>مائل (Italic)</item>
+        <item>Monospace</item>
+    </string-array>
+</resources>

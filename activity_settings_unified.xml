@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D"
+    android:orientation="vertical">
+
+    <!-- شريط علوي -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1A1A1A"
+        android:elevation="8dp"
+        app:titleTextColor="#FFFFFF"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:title="⚙️ الإعدادات" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- عنوان -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تخصيص تجربتك"
+                android:textSize="26sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اضبط الإعدادات لتناسب احتياجاتك"
+                android:textSize="14sp"
+                android:textColor="#AAAAAA"
+                android:paddingBottom="24dp" />
+
+            <!-- قسم النصوص والخطوط -->
+            <LinearLayout
+                android:id="@+id/card_text_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="#6A1B9A"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:elevation="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="النصوص والخطوط"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="التحكم في الخط، الحجم، واللون"
+                    android:textSize="13sp"
+                    android:textColor="#E0E0E0"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- قسم الخريطة والمسار -->
+            <LinearLayout
+                android:id="@+id/card_map_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="#0D47A1"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:elevation="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الخريطة والمسار"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تخصيص الخريطة والمسارات والشفافية"
+                    android:textSize="13sp"
+                    android:textColor="#E0E0E0"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- قسم المحطات الكيلومترية -->
+            <LinearLayout
+                android:id="@+id/card_station_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="#1B5E20"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:elevation="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="المحطات الكيلومترية"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تنسيق الكيلومترات وتحديثات GPS"
+                    android:textSize="13sp"
+                    android:textColor="#E0E0E0"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- قسم العناصر المتراكبة -->
+            <LinearLayout
+                android:id="@+id/card_overlay_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:background="#E65100"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:elevation="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="العناصر المتراكبة"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="إدارة العناصر الظاهرة فوق الكاميرا"
+                    android:textSize="13sp"
+                    android:textColor="#E0E0E0"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- قسم الأداء وجودة الصورة -->
+            <LinearLayout
+                android:id="@+id/card_performance_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:background="#B71C1C"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:elevation="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الأداء والجودة"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تحسين جودة الصورة وسرعة التطبيق"
+                    android:textSize="13sp"
+                    android:textColor="#E0E0E0"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- تذييل -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CameraEx v2.0"
+                android:textAlignment="center"
+                android:textSize="13sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

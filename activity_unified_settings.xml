@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚙️ الإعدادات العامة"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <!-- قسم النص -->
+        <TextView
+                android:text="📝 إعدادات النص"
+                android:textSize="20sp"
+                android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/edit_text_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="محتوى النص"
+            android:minLines="2" />
+
+        <CheckBox
+            android:id="@+id/checkbox_date_time"
+            android:text="إظهار التاريخ والوقت" />
+
+        <TextView android:text="حجم النص" />
+        <SeekBar
+            android:id="@+id/seekbar_text_size"
+            android:max="40"
+            android:progress="8" />
+
+        <TextView android:text="لون النص" />
+        <Button
+            android:id="@+id/btn_text_color"
+            android:text="اختر لون النص" />
+
+        <TextView android:text="لون الخلفية" />
+        <Button
+            android:id="@+id/btn_bg_color"
+            android:text="اختر لون الخلفية" />
+
+        <TextView android:text="شفافية الخلفية" />
+        <SeekBar
+            android:id="@+id/seekbar_background_alpha"
+            android:max="100" />
+
+        <TextView android:text="شفافية الويدجت" />
+        <SeekBar
+            android:id="@+id/seekbar_opacity"
+            android:max="100" />
+
+        <TextView android:text="نوع الخط" />
+        <Spinner
+            android:id="@+id/spinner_font_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- قسم الخريطة -->
+        <TextView
+                android:text="🗺️ إعدادات الخريطة"
+                android:textSize="20sp"
+                android:layout_marginTop="24dp" />
+
+        <TextView android:text="حجم الخريطة" />
+        <SeekBar
+            android:id="@+id/seekbar_map_size"
+            android:max="100" />
+
+        <TextView android:text="شفافية الخريطة" />
+        <SeekBar
+            android:id="@+id/seekbar_map_opacity"
+            android:max="100" />
+
+        <!-- قسم المحطات -->
+        <TextView
+                android:text="📍 المحطات الكيلومترية"
+                android:textSize="20sp"
+                android:layout_marginTop="24dp" />
+
+        <CheckBox
+            android:id="@+id/checkbox_enable_stationing"
+            android:text="تفعيل المحطات" />
+
+        <TextView android:text="الفاصل بين المحطات (متر)" />
+        <EditText
+            android:id="@+id/edit_segment_interval"
+            android:inputType="numberDecimal"
+            android:text="20" />
+
+        <!-- قسم GPX -->
+        <TextView
+                android:text="📁 استيراد مسار GPX"
+                android:textSize="20sp"
+                android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btn_import_gpx"
+            android:text="اختيار ملف GPX" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:text="حفظ وإغلاق"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/purple_500" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#FFFF3D00</color>
+
+    <!-- Camera Premium Palette -->
+    <color name="camera_background">#000000</color>
+    <color name="camera_overlay">#40000000</color>
+
+    <!-- Glass / Overlay surfaces -->
+    <color name="glass_dark">#CC000000</color>
+    <color name="glass_medium">#99000000</color>
+    <color name="glass_light">#66000000</color>
+    <color name="glass_subtle">#33000000</color>
+
+    <!-- Control Panel -->
+    <color name="panel_bg">#B3000000</color>
+    <color name="panel_border">#26FFFFFF</color>
+
+    <!-- Accent -->
+    <color name="accent_white">#FFFFFFFF</color>
+    <color name="accent_dim">#B3FFFFFF</color>
+    <color name="accent_faint">#66FFFFFF</color>
+    <color name="accent_focus">#FFFFCC00</color>
+    <color name="accent_focus_ring">#FFFFFFFF</color>
+
+    <!-- Shutter Button -->
+    <color name="shutter_outer">#FFFFFFFF</color>
+    <color name="shutter_inner">#E6FFFFFF</color>
+    <color name="shutter_pressed">#CCFFFFFF</color>
+
+    <!-- Mode Strip -->
+    <color name="mode_active_text">#FFFFFFFF</color>
+    <color name="mode_inactive_text">#80FFFFFF</color>
+    <color name="mode_indicator">#FFFFFFFF</color>
+
+    <!-- Zoom -->
+    <color name="zoom_bg">#80000000</color>
+    <color name="zoom_text">#FFFFFFFF</color>
+    <color name="zoom_pill_bg">#4DFFFFFF</color>
+    <color name="zoom_pill_selected_bg">#FFFFCC00</color>
+    <color name="zoom_pill_selected_text">#FF000000</color>
+
+    <!-- Focus -->
+    <color name="focus_slider_bg">#4DFFFFFF</color>
+    <color name="focus_slider_thumb">#FFFFFFFF</color>
+    <color name="focus_mode_btn_bg">#40FFFFFF</color>
+    <color name="focus_mode_btn_active_bg">#FFFFCC00</color>
+    <color name="focus_mode_btn_active_text">#FF000000</color>
+
+    <!-- Settings -->
+    <color name="settings_bg">#F0121212</color>
+    <color name="settings_card_bg">#FF1E1E1E</color>
+    <color name="settings_text_primary">#FFFFFFFF</color>
+    <color name="settings_text_secondary">#99FFFFFF</color>
+    <color name="settings_divider">#1AFFFFFF</color>
+    <color name="settings_accent">#FF2196F3</color>
+
+    <!-- Layer system -->
+    <color name="layer_selected_border">#FF2196F3</color>
+    <color name="layer_locked_tint">#80FFFFFF</color>
+    <color name="snap_guide_color">#60FF4444</color>
+</resources>
